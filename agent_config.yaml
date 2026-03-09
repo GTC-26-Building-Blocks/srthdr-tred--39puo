@@ -1,0 +1,17 @@
+mcp_servers:
+  books:
+    args:
+    - run
+    - -i
+    - --rm
+    - blocky-bits/mcp-books
+    command: docker
+    transport: stdio
+model:
+  api_key: $LITELLM_KEY
+  max_tokens: 128000
+  name: nvidia/nemotron-3-super-120b-a12b
+  temperature: 0.5
+  url: https://litellm.apps.inference-tme.nvidia.com/v1
+system_prompt: You are a helpful assistant
+tool_prompt_hints: {}
